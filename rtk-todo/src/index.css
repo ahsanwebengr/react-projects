@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        font-family: "Proxima Nova", system-ui, sans-serif;
+    }
+}
+
+h2 {
+    @apply text-2xl font-semibold tracking-wide leading-8 text-center
+}
+
+.overly {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
+}

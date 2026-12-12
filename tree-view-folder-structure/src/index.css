@@ -1,0 +1,58 @@
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #222;
+  color: #f9f9f9;
+  padding: 20px;
+}
+
+h2 {
+  margin-bottom: 16px;
+  color: #2563eb; /* Blue heading */
+}
+
+/* Tree view container */
+.tree-view {
+  border: 1px solid #444;
+  background: #333;
+  padding: 12px;
+  border-radius: 8px;
+  max-width: 400px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* Folder */
+.folder {
+  cursor: pointer;
+  font-weight: 600;
+  color: #f7f7f7;
+  margin: 4px 0;
+  display: flex;
+  align-items: center;
+}
+
+.folder:hover {
+  color: #1d4ed8;
+}
+
+/* File */
+.file {
+  margin-left: 24px;
+  padding: 2px 0;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  cursor: pointer;
+}
+
+.children {
+  margin-left: 16px;
+  border-left: 1px dashed #d1d5db; /* vertical line */
+  padding-left: 12px;
+}
